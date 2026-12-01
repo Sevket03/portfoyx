@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PortfoyX — Emlak Ofisleri İçin Masaüstü Portföy Yönetimi</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif; }
+    body { background: #f8fafc; color: #0f172a; line-height: 1.6; }
+    a { text-decoration: none; }
+
+    /* Navbar */
+    .nav { background: #ffffff; border-bottom: 1px solid #e2e8f0; position: sticky; top: 0; z-index: 50; }
+    .nav-inner { max-width: 1080px; margin: 0 auto; padding: 14px 20px; display: flex; justify-content: space-between; align-items: center; }
+    .logo { font-size: 22px; font-weight: 900; color: #1e3a8a; letter-spacing: -0.5px; }
+    .logo span { color: #2563eb; }
+    .nav-btn { background: #16a34a; color: #fff; padding: 9px 16px; border-radius: 8px; font-size: 13px; font-weight: 700; transition: opacity .2s; }
+    .nav-btn:hover { opacity: 0.9; }
+
+    /* Hero */
+    .hero { background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%); color: #fff; padding: 72px 20px 64px; text-align: center; }
+    .hero-inner { max-width: 820px; margin: 0 auto; }
+    .pill { display: inline-block; background: rgba(56, 189, 248, 0.16); color: #7dd3fc; border: 1px solid rgba(125, 211, 252, 0.35); padding: 6px 14px; border-radius: 999px; font-size: 13px; font-weight: 700; margin-bottom: 20px; }
+    .hero h1 { font-size: 40px; font-weight: 900; line-height: 1.18; margin-bottom: 18px; letter-spacing: -0.6px; }
+    .hero p { font-size: 18px; color: #cbd5e1; max-width: 660px; margin: 0 auto 30px; }
+    .cta-group { display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; margin-bottom: 18px; }
+    .btn-primary { background: #2563eb; color: #fff; padding: 15px 28px; border-radius: 10px; font-size: 16px; font-weight: 800; box-shadow: 0 10px 25px rgba(37, 99, 235, 0.35); transition: transform .15s; }
+    .btn-primary:hover { transform: translateY(-2px); background: #1d4ed8; }
+    .btn-wa { background: #16a34a; color: #fff; padding: 15px 26px; border-radius: 10px; font-size: 16px; font-weight: 700; transition: transform .15s; }
+    .btn-wa:hover { transform: translateY(-2px); background: #15803d; }
+    .meta-note { font-size: 13px; color: #94a3b8; margin-bottom: 24px; }
+
+    /* SmartScreen Box */
+    .smartscreen { max-width: 640px; margin: 0 auto; background: rgba(254, 243, 199, 0.12); border: 1px solid rgba(251, 191, 36, 0.4); border-radius: 10px; padding: 12px 16px; font-size: 13px; color: #fde68a; text-align: left; }
+    .smartscreen strong { color: #fff; }
+
+    /* Sections */
+    .container { max-width: 1080px; margin: 0 auto; padding: 64px 20px; }
+    .section-title { text-align: center; font-size: 30px; font-weight: 800; color: #0f172a; margin-bottom: 10px; }
+    .section-sub { text-align: center; color: #64748b; font-size: 16px; max-width: 600px; margin: 0 auto 42px; }
+
+    /* Features Grid */
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px; }
+    .card { background: #fff; border: 1px solid #e2e8f0; border-radius: 14px; padding: 24px; box-shadow: 0 4px 12px rgba(15, 23, 42, 0.04); }
+    .icon { font-size: 28px; margin-bottom: 12px; display: inline-block; }
+    .card h3 { font-size: 17px; font-weight: 800; color: #1e3a8a; margin-bottom: 8px; }
+    .card p { font-size: 14px; color: #475569; }
+
+    /* Pricing / Offer Box */
+    .offer-wrap { background: #0f172a; color: #fff; border-radius: 18px; padding: 44px 28px; text-align: center; box-shadow: 0 20px 40px rgba(15, 23, 42, 0.15); }
+    .offer-wrap h2 { font-size: 28px; font-weight: 900; margin-bottom: 12px; }
+    .offer-wrap p { color: #cbd5e1; max-width: 620px; margin: 0 auto 24px; font-size: 16px; }
+    .badges { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-bottom: 28px; }
+    .b-item { background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.16); padding: 7px 14px; border-radius: 8px; font-size: 13px; font-weight: 600; color: #e2e8f0; }
+
+    footer { text-align: center; padding: 28px 20px; font-size: 13px; color: #64748b; border-top: 1px solid #e2e8f0; background: #fff; }
+
+    @media (max-width: 640px) {
+      .hero h1 { font-size: 29px; }
+      .hero p { font-size: 16px; }
+    }
+  </style>
+</head>
+<body>
+
+  <nav class="nav">
+    <div class="nav-inner">
+      <div class="logo">Portfoy<span>X</span></div>
+      <a class="nav-btn" href="https://api.whatsapp.com/send?phone=905446315086&text=Merhaba%2C%20PortfoyX%20hakkinda%20bilgi%20ve%20lisans%20fiyati%20almak%20istiyorum." target="_blank">WhatsApp İletişim</a>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="hero-inner">
+      <div class="pill">v1.1.0 Yayında • Aylık Abonelik Yok</div>
+      <h1>Emlak Ofisiniz İçin İnternetsiz, Hızlı ve Güvenli Portföy Yönetimi</h1>
+      <p>Verileriniz sadece kendi bilgisayarınızda güvende kalır. Tek tıkla ofis logolu PDF broşür hazırlayın, alıcılarınızı portföylerle eşleştirin ve WhatsApp'tan anında paylaşın.</p>
+
+      <div class="cta-group">
+        <a class="btn-primary" href="https://github.com/Sevket03/portfoyx/releases/download/v1.1.0/PortfoyX.Setup.1.1.0.exe">
+          ⬇ 7 Gün Ücretsiz İndir (v1.1.0)
+        </a>
+        <a class="btn-wa" href="https://api.whatsapp.com/send?phone=905446315086&text=Merhaba%2C%20PortfoyX%20lisansi%20almak%20istiyorum." target="_blank">
+          💬 WhatsApp'tan Bilgi Al
+        </a>
+      </div>
+
+      <div class="meta-note">Windows 10 / 11 (64-bit) • 30 Saniyede Kurulum • Kredi Kartı Gerekmez</div>
+
+      <div class="smartscreen">
+        <strong>Kurulum Notu:</strong> Windows ilk kurulumda <em>"Windows kişisel bilgisayarınızı korudu"</em> uyarısı verirse, penceredeki <strong>Ek Bilgi</strong> yazısına tıklayıp <strong>Yine de Çalıştır</strong> butonuna basmanız yeterlidir.
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <h2 class="section-title">Sahadaki Emlakçı İçin Tasarlandı</h2>
+    <p class="section-sub">Karmaşık menüler ve aylık kira maliyetleri olmadan ofisinizin tüm ihtiyacını tek ekranda toplayın.</p>
+
+    <div class="grid">
+      <div class="card">
+        <span class="icon">📄</span>
+        <h3>Tek Tıkla PDF Portföy Broşürü</h3>
+        <p>Kendi ofis logonuz, iletişim bilgileriniz, kırpmasız tüm fotoğraflar ve 2 sütunlu özellik tablosuyla saniyeler içinde kurumsal PDF sunum oluşturun.</p>
+      </div>
+      <div class="card">
+        <span class="icon">🎯</span>
+        <h3>Akıllı Alıcı Eşleştirme</h3>
+        <p>Yeni bir portföy girdiğinizde "Alıcı Bul" butonuna basın; rehberinizdeki bütçe, oda ve konum kriterine uyan müşterileri anında listeleyip WhatsApp'tan yazın.</p>
+      </div>
+      <div class="card">
+        <span class="icon">🔒</span>
+        <h3>Müşteri Sunum Modu (KVKK)</h3>
+        <p>Müşteri yanınızdayken tek tıkla Sunum Modu'nu açın; mal sahibi telefonları, dip fiyatlar, ciro özeti ve diğer alıcı kayıtları anında gizlensin.</p>
+      </div>
+      <div class="card">
+        <span class="icon">💬</span>
+        <h3>Hızlı WhatsApp Paylaşım & Ciro</h3>
+        <p>Hassas bilgileri dışarıda bırakan hazır ilan özetini tek tıkla WhatsApp'ta paylaşın; ofisinizin aktif portföy hacmini ve tamamlanan işlemlerini tek ekranda izleyin.</p>
+      </div>
+    </div>
+  </main>
+
+  <section class="container" style="padding-top: 0;">
+    <div class="offer-wrap">
+      <h2>Önce 7 Gün Ücretsiz Kullanın, Memnun Kalırsanız Lisanslayın</h2>
+      <p>Deneme süresinde tüm özellikler kısıtlamasız açıktır. Süre dolduğunda girdiğiniz hiçbir ilan veya müşteri kaydı silinmez; tek seferlik ömür boyu lisans anahtarınızı girerek kaldığınız yerden devam edersiniz.</p>
+      <div class="badges">
+        <span class="b-item">✓ Aylık / Yıllık Aidat Yok</span>
+        <span class="b-item">✓ %100 Yerel Veri Güvenliği</span>
+        <span class="b-item">✓ İnternetsiz Çalışır</span>
+        <span class="b-item">✓ Ömür Boyu Tek Ödeme</span>
+      </div>
+      <div class="cta-group" style="margin-bottom: 0;">
+        <a class="btn-primary" href="https://github.com/Sevket03/portfoyx/releases/download/v1.1.0/PortfoyX.Setup.1.1.0.exe">
+          ⬇ Hemen Ücretsiz Dene
+        </a>
+        <a class="btn-wa" href="https://api.whatsapp.com/send?phone=905446315086&text=Merhaba%2C%20PortfoyX%20omur%20boyu%20lisans%20fiyati%20nedir%3F" target="_blank">
+          💬 Lisans Fiyatı Al
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    © 2026 PortfoyX — Profesyonel Masaüstü Emlak Portföy Yönetimi
+  </footer>
+
+</body>
+</html>
